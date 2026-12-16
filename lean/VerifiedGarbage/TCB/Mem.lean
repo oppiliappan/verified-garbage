@@ -67,3 +67,5 @@ instance (rs : List Region) (a : Addr) (n : Nat) : Decidable (InRegions rs a n) 
   unfold InRegions; infer_instance
 
 end VG
+
+-- ci: force a full lean rebuild to measure proof checking time
